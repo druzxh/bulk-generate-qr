@@ -1,0 +1,103 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# Virtual Environment
+venv/
+env/
+ENV/
+env.bak/
+venv.bak/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS Files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Project Specific Files
+uploads/
+temp/
+qr_codes/
+qr_codes_lama/
+extracted_qr/
+
+# Generated Files
+*.zip
+test_result*.zip
+bulk_qr_result*.zip
+test_qr_*.zip
+
+# Excel Files (kecuali sample)
+*.xlsx
+!sample_data.xlsx
+!sample_pegawai_diskominfo.xlsx
+
+# Test Files
+test_*.py
+test_*.xlsx
+updated_test_data.xlsx
+test_data_with_duplicates.xlsx
+
+# Log Files
+*.log
+logs/
+
+# Temporary Files
+*.tmp
+*.temp
+
+# Cache
+.cache/
+.pytest_cache/
+
+# Environment Variables
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# Documentation Generated Files
+*.md.backup
+
+# Coverage Reports
+htmlcov/
+.coverage
+.coverage.*
+coverage.xml
+*.cover
+.hypothesis/
+
+# Jupyter Notebook
+.ipynb_checkpoints
